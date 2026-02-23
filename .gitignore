@@ -1,0 +1,5 @@
+dataset/
+archive/
+models/
+__pycache__/
+*.h5
